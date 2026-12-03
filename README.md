@@ -9,7 +9,7 @@
 
 1. 저장소의 **Settings → Pages**로 가요.
 2. **Build and deployment → Source**를 `Deploy from a branch`로 두고, Branch는 `main` / `/ (root)`를 골라 **Save**를 눌러요.
-3. 1~2분 뒤 `https://shy0un011-bit.github.io/dandi-busan/`에서 사이트가 열려요.
+3. 1~2분 뒤 `https://dandi-busan.github.io/`에서 사이트가 열려요.
 
 이후에는 `main` 브랜치에 파일을 올릴 때마다 자동으로 다시 배포돼요.
 
